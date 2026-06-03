@@ -1,20 +1,12 @@
 GUI Application:
 
 The GUI is used for user interface to control the drone. GUI includes the following features:
+- 
+- 
+- 
+- 
+- 
 
-# 
-from fly.core.dataManager import
-
-#
-from PyQt6.QtWidgets import
-
-# 
-from PyQt6.QtGui import QIcon, QAction
-from PyQt6.QtCore import Qt
-from qasync import asyncSlot, QEventLoop
-
-
-#
 def is_valid_port(port: str) -> bool
 
 #
