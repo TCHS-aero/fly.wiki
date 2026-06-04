@@ -22,7 +22,7 @@ class HistoryLineEdit(QComboBox)
 class TC_Drone_App(QMainWindow)
 - def __init__(self): Creates a window that allows user tocontrol the drone & battery status
      - e.g. connect & disconnect the drone
-     - move the drone is all directions
+     - move the drone in all directions
      - presents battery status
 
 #
