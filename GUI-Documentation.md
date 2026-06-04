@@ -25,26 +25,34 @@ class TC_Drone_App(QMainWindow)
      - move the drone is all directions
      - presents battery status
 
-     #
-     class StreamToTextBox:
+#
+class StreamToTextBox:
+- redirects the print to GUI console
 
-          #
-           def __init__(self, text_edit)
 
-          #
-          def write(self, text):
+# 
+async def update_battery(self):
+- updates the battery status
 
-          #
-          def flush(self):
+#
+async def takeoff_land_toggle(self):
+- enables or disables taking off or landing based on drone status
 
-    #
-    async def update_battery(self):
+#
+async def run_checks_on_connect(self):
+- Checking battery status and takeoff_toggle in the background when connect successfully with the drone
 
-          #
-          async def takeoff_land_toggle(self):
+#
+closeEvent(self, event):
+- close the GUI
 
-    #
-    async def run_checks_on_connect(self):
+#
+on_connect(self):
+- using the port from the user and connects it to the drone
+
+#
+on_disconnect(self):
+- 
 
 
 
