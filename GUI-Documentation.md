@@ -83,7 +83,20 @@ move_right(self):
 - move the drone right
 
 #
+move_forward(self):
+- move the drone forward
 
+#
+move_backward(self):
+- move the drone backward
+
+#
+stoping_movement(self):
+- stop any movements of the drone
+
+#
+return_to_launch(self):
+- drone return to the place where it's launched & land
 
 
 
