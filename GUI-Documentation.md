@@ -64,7 +64,26 @@ on_land(self):
 
 #
 execute_movement(self, direction, method):
-- 
+- Give a commend to the drone to move somewhere and the drone executes it
+
+#
+move_up(self):
+- move up the drone
+
+#
+move_down(self):
+- move down the drone
+
+#
+move_left(self):
+- move the drone left
+
+#
+move_right(self):
+- move the drone right
+
+#
+
 
 
 
