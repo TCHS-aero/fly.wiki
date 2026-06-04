@@ -29,7 +29,6 @@ class TC_Drone_App(QMainWindow)
 class StreamToTextBox:
 - redirects the print to GUI console
 
-
 # 
 async def update_battery(self):
 - updates the battery status
@@ -64,42 +63,4 @@ on_land(self):
 
 #
 execute_movement(self, direction, method):
-- Give a commend to the drone to move somewhere and the drone executes it
-
-#
-move_up(self):
-- move up the drone
-
-#
-move_down(self):
-- move down the drone
-
-#
-move_left(self):
-- move the drone left
-
-#
-move_right(self):
-- move the drone right
-
-#
-move_forward(self):
-- move the drone forward
-
-#
-move_backward(self):
-- move the drone backward
-
-#
-stoping_movement(self):
-- stop any movements of the drone
-
-#
-return_to_launch(self):
-- drone return to the place where it's launched & land
-
-
-
-
-
-          
+- Give a commend to the drone to move somewhere and the drone executes it         
