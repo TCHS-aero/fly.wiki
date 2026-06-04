@@ -44,7 +44,7 @@ async def run_checks_on_connect(self):
 
 #
 closeEvent(self, event):
-- close the GUI
+- close the GUI ( side note: need to disconnect the drone before closing the GUI)
 
 #
 on_connect(self):
@@ -52,7 +52,21 @@ on_connect(self):
 
 #
 on_disconnect(self):
+- disconnect the drone
+
+#
+on_takeoff(self):
+- take off the drone
+
+#
+on_land(self):
+- land the drone
+
+#
+execute_movement(self, direction, method):
 - 
+
+
 
 
 
