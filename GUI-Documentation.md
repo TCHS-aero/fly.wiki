@@ -5,10 +5,10 @@ The GUI is used for user interface to control the drone. GUI includes the follow
 - Controlling to different places
 - Real time data collections 
 
-def is_valid_port(port: str) -> bool
+# def is_valid_port(port: str) -> bool
     Checks if user is entering the correct format port string and blocks incorrect ones.
 
-class HistoryLineEdit(QComboBox)
+# class HistoryLineEdit(QComboBox)
      Changes the history of the port using the methods shown below. 
      - def set_empty_state(self): Empty previous port histories
      - def update_items(self, items): Updates the port and uses set_empty_state(self) to clear previous history the current port changes
