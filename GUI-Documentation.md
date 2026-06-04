@@ -7,8 +7,7 @@ The GUI is used for user interface to control the drone. GUI includes the follow
 
 # 
 def is_valid_port(port: str) -> bool
-    #
-    Checks if user is entering the correct format port string and blocks incorrect ones.
+- Checks if user is entering the correct format port string and blocks incorrect ones.
 
 # 
 class HistoryLineEdit(QComboBox)
